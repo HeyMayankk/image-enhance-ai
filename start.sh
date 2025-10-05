@@ -1,0 +1,36 @@
+#!/bin/bash
+
+echo "========================================"
+echo "  AI Room Enhancement Tool"
+echo "========================================"
+echo ""
+
+# Check if virtual environment exists
+if [ ! -d "venv" ]; then
+    echo "❌ Virtual environment not found!"
+    echo "Please run setup.sh first"
+    echo ""
+    exit 1
+fi
+
+# Activate virtual environment
+echo "Activating virtual environment..."
+source venv/bin/activate
+
+# Start the application
+echo ""
+echo "========================================"
+echo "  Starting Application..."
+echo "========================================"
+echo ""
+echo "The application will start in a few seconds..."
+echo "When ready, open your browser to:"
+echo "  http://localhost:5000"
+echo ""
+echo "Press Ctrl+C to stop the server"
+echo "========================================"
+echo ""
+
+python3 app.py
+
+echo ""
